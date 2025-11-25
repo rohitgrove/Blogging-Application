@@ -61,8 +61,5 @@ public class BlogAppApisApplication implements CommandLineRunner{
 		{
 			e.printStackTrace();
 		}
-		
 	}
-	
-	
 }
